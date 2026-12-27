@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BIRRUL TOP UP | Top Up Game</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">BIRRUL<span>TOP UP</span></div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#topup">Top Up</a>
+            <a href="#pembayaran">Pembayaran</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="tagline">PLATFORM TOP UP GAME</span>
+
+            <h1>
+                TOP UP GAME.<br>
+                <span>CEPAT & PRAKTIS.</span>
+            </h1>
+
+            <p>
+                Isi kebutuhan game favoritmu dengan mudah,
+                cepat, dan praktis bersama Birrul Top Up.
+            </p>
+
+            <a href="#topup" class="hero-button">Mulai Top Up</a>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main class="container" id="topup">
+
+        <!-- PILIH GAME -->
+        <section class="card">
+            <div class="section-title">
+                <span>01</span>
+                <div>
+                    <h2>Pilih Game</h2>
+                    <p>Pilih game yang ingin kamu top up.</p>
+                </div>
+            </div>
+
+            <div class="game-list">
+                <button class="game-item active" data-game="ml">
+                    <div class="game-icon">⚔️</div>
+                    <h3>Mobile Legends</h3>
+                    <p>Bang Bang</p>
+                </button>
+
+                <button class="game-item" data-game="ff">
+                    <div class="game-icon">🔥</div>
+                    <h3>Free Fire</h3>
+                    <p>Garena</p>
+                </button>
+
+                <button class="game-item" data-game="pubg">
+                    <div class="game-icon">🎯</div>
+                    <h3>PUBG Mobile</h3>
+                    <p>Battle Royale</p>
+                </button>
+
+                <button class="game-item" data-game="genshin">
+                    <div class="game-icon">✨</div>
+                    <h3>Genshin Impact</h3>
+                    <p>Hoyoverse</p>
+                </button>
+            </div>
+        </section>
+
+        <!-- DATA AKUN -->
+        <section class="card">
+            <div class="section-title">
+                <span>02</span>
+                <div>
+                    <h2>Data Akun</h2>
+                    <p>Masukkan informasi akun game kamu.</p>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="userId">User ID</label>
+                <input
+                    type="text"
+                    id="userId"
+                    placeholder="Masukkan User ID"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="serverId">Server ID (Jika diperlukan)</label>
+                <input
+                    type="text"
+                    id="serverId"
+                    placeholder="Masukkan Server ID"
+                >
+            </div>
+        </section>
+
+        <!-- PILIH NOMINAL -->
+        <section class="card">
+            <div class="section-title">
+                <span>03</span>
+                <div>
+                    <h2>Pilih Nominal</h2>
+                    <p>Pilih jumlah item yang ingin dibeli.</p>
+                </div>
+            </div>
+
+            <div class="product-list" id="productList"></div>
+        </section>
+
+        <!-- PEMBAYARAN -->
+        <section class="card" id="pembayaran">
+            <div class="section-title">
+                <span>04</span>
+                <div>
+                    <h2>Metode Pembayaran</h2>
+                    <p>Pilih metode pembayaran yang tersedia.</p>
+                </div>
+            </div>
+
+            <div class="payment-list">
+                <button class="payment-item active" data-payment="QRIS">
+                    QRIS
+                </button>
+
+                <button class="payment-item" data-payment="DANA">
+                    DANA
+                </button>
+
+                <button class="payment-item" data-payment="OVO">
+                    OVO
+                </button>
+
+                <button class="payment-item" data-payment="Transfer Bank">
+                    Transfer Bank
+                </button>
+            </div>
+        </section>
+
+        <!-- RINGKASAN -->
+        <section class="card">
+            <div class="section-title">
+                <span>05</span>
+                <div>
+                    <h2>Ringkasan Pesanan</h2>
+                    <p>Periksa pesanan sebelum melanjutkan.</p>
+                </div>
+            </div>
+
+            <div class="summary">
+                <div class="summary-row">
+                    <span>Game</span>
+                    <strong id="summaryGame">Mobile Legends</strong>
+                </div>
+
+                <div class="summary-row">
+                    <span>User ID</span>
+                    <strong id="summaryUser">-</strong>
+                </div>
+
+                <div class="summary-row">
+                    <span>Nominal</span>
+                    <strong id="summaryProduct">Belum dipilih</strong>
+                </div>
+
+                <div class="summary-row">
+                    <span>Pembayaran</span>
+                    <strong id="summaryPayment">QRIS</strong>
+                </div>
+
+                <div class="summary-row total">
+                    <span>Total Pembayaran</span>
+                    <strong id="summaryTotal">Rp0</strong>
+                </div>
+            </div>
+
+            <button class="checkout-button" id="checkoutButton">
+                Konfirmasi Pesanan
+            </button>
+
+            <p class="disclaimer">
+                *Website ini masih berupa demo. Pembayaran belum
+                terhubung dengan payment gateway.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>BIRRUL TOP UP</h2>
+        <p>Top Up Game Cepat, Aman, dan Praktis.</p>
+        <p class="copyright">
+            © 2026 BIRRUL TOP UP. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
