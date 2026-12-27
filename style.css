@@ -1,0 +1,482 @@
+/* ==========================
+   BIRRUL TOP UP
+   MAIN STYLESHEET
+========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --background: #090b16;
+    --surface: #111528;
+    --surface-light: #191f38;
+    --primary: #8b5cf6;
+    --secondary: #06b6d4;
+    --white: #ffffff;
+    --muted: #a1a1aa;
+    --border: #292f49;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--background);
+    color: var(--white);
+}
+
+/* HEADER */
+
+.header {
+    width: 100%;
+    min-height: 75px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(17, 21, 40, 0.95);
+    border-bottom: 1px solid var(--border);
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--primary);
+    margin-left: 5px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--secondary);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 420px;
+    padding: 90px 8%;
+    display: flex;
+    align-items: center;
+    background:
+        radial-gradient(circle at 80% 30%, #35215f 0%, transparent 35%),
+        linear-gradient(135deg, #17112e, #101a35, #090b16);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tagline {
+    display: inline-block;
+    padding: 8px 15px;
+    border: 1px solid var(--primary);
+    border-radius: 30px;
+    color: #c4b5fd;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 5vw, 58px);
+    line-height: 1.15;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    color: var(--primary);
+}
+
+.hero p {
+    margin-top: 20px;
+    color: var(--muted);
+    line-height: 1.8;
+    max-width: 500px;
+}
+
+.hero-button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 28px;
+    border-radius: 8px;
+    background: linear-gradient(
+        90deg,
+        var(--primary),
+        var(--secondary)
+    );
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px #8b5cf655;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 85%;
+    max-width: 1100px;
+    margin: 45px auto;
+}
+
+/* CARD */
+
+.card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 30px #00000020;
+}
+
+/* SECTION TITLE */
+
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.section-title > span {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    color: #c4b5fd;
+    background: #8b5cf622;
+    font-weight: 800;
+}
+
+.section-title h2 {
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.section-title p {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+/* GAME LIST */
+
+.game-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.game-item {
+    padding: 20px 10px;
+    background: var(--surface-light);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.game-item:hover {
+    border-color: var(--primary);
+    transform: translateY(-4px);
+}
+
+.game-item.active {
+    border: 2px solid var(--primary);
+    background: #241b43;
+}
+
+.game-icon {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.game-item h3 {
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.game-item p {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+/* FORM */
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 9px;
+    color: #d4d4d8;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: #090d1c;
+    color: white;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.form-group input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 10px #8b5cf633;
+}
+
+.form-group input::placeholder {
+    color: #666b7c;
+}
+
+/* PRODUCT LIST */
+
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.product-item {
+    padding: 20px;
+    border-radius: 12px;
+    background: var(--surface-light);
+    border: 1px solid var(--border);
+    color: white;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.product-item:hover {
+    border-color: var(--secondary);
+    transform: translateY(-3px);
+}
+
+.product-item.active {
+    border: 2px solid var(--secondary);
+    background: #102d3b;
+}
+
+.product-item h3 {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.product-item p {
+    font-size: 14px;
+    color: var(--secondary);
+    font-weight: 700;
+}
+
+/* PAYMENT */
+
+.payment-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.payment-item {
+    padding: 17px 10px;
+    background: var(--surface-light);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.payment-item:hover,
+.payment-item.active {
+    border-color: var(--primary);
+    background: #241b43;
+}
+
+/* SUMMARY */
+
+.summary {
+    padding: 20px;
+    border-radius: 12px;
+    background: var(--surface-light);
+    margin-bottom: 20px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 13px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+}
+
+.summary-row span {
+    color: var(--muted);
+}
+
+.summary-row strong {
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.summary-row.total {
+    border: none;
+    padding-top: 20px;
+    font-size: 18px;
+}
+
+.summary-row.total strong {
+    color: var(--secondary);
+}
+
+/* CHECKOUT */
+
+.checkout-button {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(
+        90deg,
+        var(--primary),
+        var(--secondary)
+    );
+    color: white;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.checkout-button:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+.disclaimer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 1px solid var(--border);
+    background: #0d1020;
+}
+
+footer h2 {
+    color: var(--primary);
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.copyright {
+    margin-top: 20px;
+    font-size: 11px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+    .container {
+        width: 92%;
+    }
+
+    .game-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .product-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .payment-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .header {
+        padding: 20px 5%;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        gap: 18px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 65px 6%;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .section-title h2 {
+        font-size: 16px;
+    }
+
+    .summary-row {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 350px) {
+    .product-list,
+    .game-list {
+        grid-template-columns: 1fr;
+    }
+}
